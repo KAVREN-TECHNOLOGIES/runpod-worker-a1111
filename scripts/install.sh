@@ -5,6 +5,8 @@ rm -rf /workspace/stable-diffusion-webui
 echo "Deleting venv"
 rm -rf /workspace/venv
 
+mkdir /workspace
+
 echo "Cloning A1111 repo to /workspace"
 cd /workspace
 git clone --depth=1 https://github.com/AUTOMATIC1111/stable-diffusion-webui.git
